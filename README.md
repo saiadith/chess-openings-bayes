@@ -10,5 +10,3 @@ Bayesian hierarchical model of 326k Lichess rated blitz games (March 2016, games
 Model: ordered logistic (loss, draw, win) with rating difference, White's first-move edge, a skill-dependent draw band, and opening effects pooled within opening families. Fitted in PyMC (NUTS, 4 chains; max R-hat 1.0, no divergences).
 
 Run: open the notebook in Colab and run all cells (about 15 to 20 minutes).
-
-Limits: one month and one time control; opening names mark the last book position; players choose openings, so some selection bias remains.
